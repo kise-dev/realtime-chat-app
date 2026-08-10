@@ -11,6 +11,30 @@ A small real-time chat application built for a 24-hour technical challenge.
 
 ## Features
 
+## Live Backend
+
+The backend is deployed on Render:
+
+https://realtime-chat-api-uyqv.onrender.com
+
+Health check:
+
+https://realtime-chat-api-uyqv.onrender.com/api/health
+
+The mobile application uses this deployed backend for REST API and Socket.io communication.
+
+## Demo Features
+
+- Real-time messaging using Socket.io
+- Message history persistence with SQLite
+- Message timestamps
+- Dummy username authentication
+- Typing indicator
+- Online user count
+- React Native mobile client
+- Web client for real-time testing
+- Public backend deployment on Render
+
 ### Required
 - Send messages
 - Receive messages instantly with Socket.io
@@ -246,5 +270,5 @@ and configure environment variables from `backend/.env.example`.
 If the mobile app uses a deployed backend, set:
 
 ```env
-EXPO_PUBLIC_API_URL=https://YOUR-BACKEND.example.com
+EXPO_PUBLIC_API_URL=https://realtime-chat-api-uyqv.onrender.com
 ```
