@@ -5,6 +5,10 @@
   "build": {
     "preview": {
       "distribution": "internal",
+      "environment": "preview",
+      "env": {
+        "EXPO_PUBLIC_API_URL": "https://realtime-chat-api-uyqv.onrender.com"
+      },
       "android": {
         "buildType": "apk"
       }
